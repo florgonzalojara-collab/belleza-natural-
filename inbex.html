@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Estética - Revela tu resplandor natural</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap');
+        
+        :root {
+            --soft-nude: #fdf8f5;
+            --deep-rose: #a67c7c;
+            --gold-accent: #c5a059;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--soft-nude);
+        }
+
+        h1, h2, h3, .serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .hero-bg {
+            background: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.2)), 
+                        url('https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .service-card:hover img {
+            transform: scale(1.05);
+            transition: transform 0.5s ease;
+        }
+    </style>
+</head>
+<body class="text-stone-800">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 glass-effect border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-2xl font-semibold tracking-widest text-stone-700">
+                AURA <span class="text-rose-400 font-light">ESTÉTICA</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm uppercase tracking-tighter font-medium">
+                <a href="#inicio" class="hover:text-rose-500 transition">Inicio</a>
+                <a href="#servicios" class="hover:text-rose-500 transition">Servicios</a>
+                <a href="#nosotros" class="hover:text-rose-500 transition">Filosofía</a>
+                <a href="#contacto" class="bg-stone-800 text-white px-6 py-2 rounded-full hover:bg-stone-700 transition">Reservar Cita</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-bg h-screen flex items-center px-6">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="max-w-2xl">
+                <span class="uppercase tracking-widest text-sm text-stone-600 mb-4 block">Cosmetología Avanzada</span>
+                <h1 class="text-6xl md:text-8xl font-light mb-8 leading-tight">Tu piel, nuestra <span class="italic">obra maestra</span>.</h1>
+                <p class="text-lg md:text-xl text-stone-700 mb-10 font-light leading-relaxed">
+                    Tratamientos personalizados que combinan ciencia dermatológica y rituales de bienestar para resaltar tu belleza única.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#servicios" class="bg-stone-800 text-white px-8 py-4 rounded-full text-sm font-semibold hover:bg-stone-700 transition uppercase tracking-widest">Explorar Tratamientos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-light mb-4">Nuestros Servicios</h2>
+                <p class="text-stone-500 max-w-xl mx-auto">Soluciones integrales para el cuidado de la piel y el cuerpo.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Servicio 1 -->
+                <div class="service-card group cursor-pointer">
+                    <div class="overflow-hidden rounded-2xl mb-6 h-80">
+                        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=800" alt="Limpieza Facial" class="w-full h-full object-cover transition duration-500">
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-2 serif text-stone-700">Faciales Profundos</h3>
+                    <p class="text-stone-500 text-sm leading-relaxed mb-4">Hidratación, detoxificación y rejuvenecimiento celular adaptado a tu tipo de piel.</p>
+                    <span class="text-rose-400 text-xs font-bold uppercase tracking-widest group-hover:underline">Leer más</span>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="service-card group cursor-pointer">
+                    <div class="overflow-hidden rounded-2xl mb-6 h-80">
+                        <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&q=80&w=800" alt="Masajes" class="w-full h-full object-cover transition duration-500">
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-2 serif text-stone-700">Modelado Corporal</h3>
+                    <p class="text-stone-500 text-sm leading-relaxed mb-4">Tecnología de vanguardia para tonificar y reducir medidas de forma no invasiva.</p>
+                    <span class="text-rose-400 text-xs font-bold uppercase tracking-widest group-hover:underline">Leer más</span>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="service-card group cursor-pointer">
+                    <div class="overflow-hidden rounded-2xl mb-6 h-80">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&q=80&w=800" alt="Maquillaje" class="w-full h-full object-cover transition duration-500">
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-2 serif text-stone-700">Dermo-Pigmentación</h3>
+                    <p class="text-stone-500 text-sm leading-relaxed mb-4">Microblading y técnicas de pigmentación natural para realzar tus facciones.</p>
+                    <span class="text-rose-400 text-xs font-bold uppercase tracking-widest group-hover:underline">Leer más</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filosofía / Nosotros -->
+    <section id="nosotros" class="py-24 bg-stone-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 items-center gap-16">
+            <div class="relative">
+                <div class="absolute -top-10 -left-10 w-40 h-40 bg-rose-100 rounded-full mix-blend-multiply filter blur-2xl opacity-70"></div>
+                <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&q=80&w=800" alt="Cosmetóloga trabajando" class="rounded-3xl shadow-2xl relative z-10">
+            </div>
+            <div>
+                <h2 class="text-4xl md:text-5xl font-light mb-8">Belleza consciente, <br><span class="italic text-rose-400">resultados reales.</span></h2>
+                <p class="text-stone-600 mb-6 leading-relaxed">
+                    En Aura, no creemos en soluciones genéricas. Cada piel tiene una historia y nosotros estamos aquí para escucharla. Utilizamos productos de alta gama con ingredientes bio-activos.
+                </p>
+                <ul class="space-y-4 mb-10">
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-check text-rose-300"></i>
+                        <span class="text-stone-700 font-medium">Diagnóstico digital gratuito</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-check text-rose-300"></i>
+                        <span class="text-stone-700 font-medium">Protocolos médicos-estéticos</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-check text-rose-300"></i>
+                        <span class="text-stone-700 font-medium">Atención exclusiva y privada</span>
+                    </li>
+                </ul>
+                <a href="#contacto" class="inline-block border-b-2 border-stone-800 pb-1 font-semibold hover:text-rose-500 hover:border-rose-500 transition">Conoce a nuestro equipo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="py-24 bg-white text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <i class="fa-solid fa-quote-left text-4xl text-rose-100 mb-8"></i>
+            <h3 class="text-3xl md:text-4xl font-light serif italic mb-10 leading-snug text-stone-700">
+                "La experiencia en Aura cambió por completo mi rutina. Mi piel nunca se había sentido tan luminosa y saludable. El trato es simplemente excepcional."
+            </h3>
+            <p class="font-semibold tracking-widest uppercase text-xs text-stone-400">— Elena Martínez, Cliente frecuente</p>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-24 bg-[#f8f1ee]">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20">
+            <div>
+                <h2 class="text-4xl font-light mb-6">Reserva tu momento</h2>
+                <p class="text-stone-500 mb-10">Estamos en el corazón de la ciudad. Ven a disfrutar de una experiencia sensorial única.</p>
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-sm">
+                            <i class="fa-solid fa-location-dot text-rose-400"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold">Ubicación</p>
+                            <p class="text-stone-500">Calle de la Belleza 123, Suite 4B</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-sm">
+                            <i class="fa-solid fa-phone text-rose-400"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold">WhatsApp</p>
+                            <p class="text-stone-500">+1 (234) 567 890</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white p-10 rounded-3xl shadow-xl">
+                <form class="space-y-6" onsubmit="event.preventDefault(); document.getElementById('success').classList.remove('hidden')">
+                    <div>
+                        <label class="text-xs uppercase font-bold tracking-widest text-stone-400 mb-2 block">Nombre Completo</label>
+                        <input type="text" class="w-full bg-stone-50 border-b border-stone-200 py-3 focus:outline-none focus:border-rose-400 transition" required>
+                    </div>
+                    <div>
+                        <label class="text-xs uppercase font-bold tracking-widest text-stone-400 mb-2 block">Email</label>
+                        <input type="email" class="w-full bg-stone-50 border-b border-stone-200 py-3 focus:outline-none focus:border-rose-400 transition" required>
+                    </div>
+                    <div>
+                        <label class="text-xs uppercase font-bold tracking-widest text-stone-400 mb-2 block">Servicio de Interés</label>
+                        <select class="w-full bg-stone-50 border-b border-stone-200 py-3 focus:outline-none focus:border-rose-400 transition">
+                            <option>Facial Avanzado</option>
+                            <option>Modelado Corporal</option>
+                            <option>Consulta Diagnóstica</option>
+                        </select>
+                    </div>
+                    <button class="w-full bg-stone-800 text-white py-5 rounded-full uppercase tracking-widest text-xs font-bold hover:bg-stone-700 transition">Solicitar Cita</button>
+                    <p id="success" class="text-green-600 text-sm text-center hidden font-medium mt-4 italic">¡Solicitud enviada! Nos contactaremos pronto.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-white border-t border-stone-100">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-lg font-semibold tracking-widest text-stone-400">
+                AURA ESTÉTICA
+            </div>
+            <div class="flex gap-8 text-sm text-stone-400 uppercase tracking-widest">
+                <a href="#" class="hover:text-rose-400 transition">Instagram</a>
+                <a href="#" class="hover:text-rose-400 transition">Facebook</a>
+                <a href="#" class="hover:text-rose-400 transition">Pinterest</a>
+            </div>
+            <p class="text-stone-300 text-xs">© 2025 Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
